@@ -6,6 +6,6 @@
 
 Строка запуска для сборка на платформе 8.3.12.1924 в Windows
 
-`cfe2cf file --platformDirectory="C:\Program Files (x86)\1cv8\8.3.15.1830\bin" Extension UI.cf`
+`cfe2cf file --platformDirectory="C:\Program Files (x86)\1cv8\8.3.12.1924\bin" Extension UI.cf`
 
 Если не указать каталог платформы, то сборка будет осуществлена последней установленной в системе
