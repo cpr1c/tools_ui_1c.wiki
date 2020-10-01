@@ -1,4 +1,4 @@
-Используется модуль [cfe2cf](https://github.com/best-tech/cfe2cf). 
+Используется модуль Oscript [cfe2cf](https://github.com/best-tech/cfe2cf). 
 
 Строка запуска для сборка на платформе 8.3.12.1924 в Linux
 
