@@ -2,7 +2,7 @@
 
 Строка запуска для сборка на платформе 8.3.12.1924 в Linux
 
-`cfe2cf file --platformDirectory=/opt/1C/8.3.12.1924 UI.cfe Extension UI.cf`
+`cfe2cf file --platformDirectory=/opt/1cv8/x86_64/8.3.12.1924 UI.cfe Extension UI.cf`
 
 Строка запуска для сборка на платформе 8.3.12.1924 в Windows
 
