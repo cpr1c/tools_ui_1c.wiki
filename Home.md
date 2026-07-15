@@ -1,1 +1,1 @@
-Welcome to the tools_ui_1c wiki!
+Переходите на сайт с документацией https://toolc.ru/docs/intro/. Этот раздел будет закрыт в скором времени 
